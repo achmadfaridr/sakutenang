@@ -1,0 +1,6 @@
+{
+  "name": "SakuTenang",
+  "description": "Aplikasi pencatatan, tabungan, anggaran, dan arus kas pribadi bergaya Bento Grid bertema Pastel Sky & Mint dengan saran keuangan AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
