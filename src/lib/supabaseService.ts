@@ -36,7 +36,7 @@ function mapSupabaseError(message: string): string {
     return 'ID login sudah terdaftar. Silakan gunakan tab Masuk atau pilih ID lain.';
   }
   if (lower.includes('password should be at least')) return 'Password minimal 6 karakter.';
-  if (lower.includes('invalid api key')) return 'VITE_SUPABASE_ANON_KEY tidak valid.';
+  if (lower.includes('invalid api key')) return 'Key Supabase publik (VITE_SUPABASE_PUBLISHABLE_KEY / VITE_SUPABASE_ANON_KEY) tidak valid.';
   return message;
 }
 
